@@ -1,0 +1,169 @@
+.pagos-container {
+	border: 2px solid #888;
+	width: 700px;
+	margin: 40px auto;
+	background: #fff;
+	box-sizing: border-box;
+	padding-bottom: 16px;
+}
+.pagos-header {
+	background: #eaeaea;
+	padding: 6px 12px;
+	font-weight: bold;
+	border-bottom: 1px solid #888;
+}
+.consultar-pagos-btn {
+	padding: 4px 16px;
+	font-size: 16px;
+	border: 1px solid #888;
+	background: #f8f8f8;
+	cursor: pointer;
+}
+#lista-pagos {
+	margin-top: 18px;
+}
+.pago-item {
+	border-bottom: 1px solid #ccc;
+	padding: 8px 0;
+	font-size: 15px;
+}
+.movimientos-container {
+	border: 2px solid #888;
+	width: 500px;
+	margin: 40px auto;
+	background: #fff;
+	box-sizing: border-box;
+}
+.movimientos-header {
+	background: #eaeaea;
+	padding: 6px 12px;
+	font-weight: bold;
+	border-bottom: 1px solid #888;
+}
+.nuevo-mov-btn {
+	margin: 12px;
+	padding: 4px 16px;
+	font-size: 16px;
+	border: 1px solid #888;
+	background: #f8f8f8;
+	cursor: pointer;
+}
+.mov-form-box {
+	border: 2px solid #888;
+	margin: 0 12px 12px 12px;
+	padding: 18px 24px;
+	background: #fff;
+	transition: max-height 0.4s cubic-bezier(.4,0,.2,1), opacity 0.3s cubic-bezier(.4,0,.2,1);
+	overflow: hidden;
+	max-height: 1000px;
+	opacity: 1;
+}
+.mov-form-box.oculto {
+	max-height: 0;
+	opacity: 0;
+	pointer-events: none;
+}
+.guardar-mov-btn, .cancelar-mov-btn {
+	padding: 4px 16px;
+	font-size: 16px;
+	border: 1px solid #888;
+	background: #f8f8f8;
+	cursor: pointer;
+}
+.form-box {
+	transition: max-height 0.4s cubic-bezier(.4,0,.2,1), opacity 0.3s cubic-bezier(.4,0,.2,1);
+	overflow: hidden;
+	max-height: 1000px;
+	opacity: 1;
+}
+.form-box.oculto {
+	max-height: 0;
+	opacity: 0;
+	pointer-events: none;
+}
+body {
+	font-family: Arial, sans-serif;
+	background: #fff;
+}
+
+.empleados-container {
+	border: 2px solid #888;
+	width: 500px;
+	margin: 40px auto;
+	background: #fff;
+	box-sizing: border-box;
+}
+
+.empleados-header {
+	background: #eaeaea;
+	padding: 6px 12px;
+	font-weight: bold;
+	border-bottom: 1px solid #888;
+}
+
+.nuevo-btn {
+	margin: 12px;
+	padding: 4px 16px;
+	font-size: 16px;
+	border: 1px solid #888;
+	background: #f8f8f8;
+	cursor: pointer;
+}
+
+.form-box {
+	border: 2px solid #888;
+	margin: 0 12px 12px 12px;
+	padding: 18px 24px;
+	background: #fff;
+}
+
+.form-row {
+	display: flex;
+	align-items: center;
+	margin-bottom: 16px;
+}
+.form-row label {
+	width: 80px;
+	font-weight: bold;
+}
+.form-row input {
+	flex: 1;
+	padding: 4px 8px;
+	border: 1px solid #888;
+	font-size: 16px;
+}
+
+.rol-fieldset {
+	border: 1px solid #333;
+	padding: 8px 16px 8px 8px;
+	margin-bottom: 18px;
+	width: 260px;
+}
+.rol-fieldset legend {
+	font-weight: bold;
+}
+.rol-label {
+	display: flex;
+	align-items: center;
+	margin-bottom: 6px;
+	font-size: 16px;
+}
+.rol-label input[type="radio"] {
+	accent-color: #888;
+	width: 22px;
+	height: 22px;
+	margin-right: 8px;
+}
+
+.form-actions {
+	display: flex;
+	justify-content: flex-end;
+	gap: 8px;
+}
+.guardar-btn, .cancelar-btn {
+	padding: 4px 16px;
+	font-size: 16px;
+	border: 1px solid #888;
+	background: #f8f8f8;
+	cursor: pointer;
+}
